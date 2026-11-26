@@ -23,7 +23,7 @@
                 android:layout_width="@dimen/imageViewIconSize"
                 android:layout_height="@dimen/imageViewIconSize"
                 android:padding="@dimen/imageViewIcon_Padding"
-                android:src="@drawable/ic_flecha" />
+                android:src="@drawable/ic_arrow" />
             <TextView
                 android:id="@+id/TXV_FRGProfile_Title"
                 android:layout_width="0dp"

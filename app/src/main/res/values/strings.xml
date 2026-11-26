@@ -70,4 +70,21 @@
     <string name="FRGProfile_Text_Permissions">Permisos</string>
     <string name="FRGProfile_Text_PermissionsX">Leer, Escribir, Eliminar</string>
     <string name="FRGProfile_BTNChangePassword">Cambiar contraseña</string>
+
+    <string name="FRGCart_Title">Carrito de Compras</string>
+    <string name="FRGCart_TXVEmptyCart">Vaciar</string>
+    <string name="FRGCart_TXVSubtotal">Subtotal:</string>
+    <string name="FRGCart_TXVShipping">Envío:</string>
+    <string name="FRGCart_TXVTotal">Total:</string>
+    <string name="FRGCart_BTNFinishPurchase">Finalizar Compra</string>
+    <string name="cart_amount">%1$.2f Bs.</string>
+    <string name="back">Volver</string>
+    <string name="delete_product">Eliminar producto</string>
+    <string name="ITCart_TXVUnitPrice">Precio: %1$.2f Bs.</string>
+    <string name="decrease_quantity">Disminuir cantidad</string>
+    <string name="increase_quantity">Aumentar cantidad</string>
+    <string name="toastPlus">MAS</string>
+    <string name="toastMinus">MENOS</string>
+    <string name="toastThanks">GRACIAS POR SU COMPRA</string>
+
 </resources>

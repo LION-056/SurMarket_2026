@@ -31,7 +31,7 @@
     <dimen name="cardview_default_corner_radius_2">24dp</dimen>
     <dimen name="textView_multiline_height">90dp</dimen>
     <dimen name="chip_margin_end">8dp</dimen>
-    <!-- dimens Perfil -->
+    <!--Perfil -->
     <dimen name="profile_avatar_size">100dp</dimen>
     <dimen name="profile_avatar_radius">38dp</dimen>
     <dimen name="profile_icon_bg_size">32dp</dimen>
@@ -39,5 +39,14 @@
     <dimen name="profile_icon_size">16dp</dimen>
     <dimen name="profile_row_margin_bottom">6dp</dimen>
     <dimen name="profile_text_margin_start">12dp</dimen>
+
+    <dimen name="FRGCartSpacing">16dp</dimen>
+    <dimen name="FRGCartRowSpacing">8dp</dimen>
+    <dimen name="FRGCartButtonHeight">56dp</dimen>
+    <dimen name="FRGCartButtonCornerRadius">28dp</dimen>
+    <dimen name="FRGCartButtonMarginBottom">72dp</dimen>
+    <dimen name="FRGCartDividerHeight">1dp</dimen>
+    <dimen name="ITCartImageSize">80dp</dimen>
+    <dimen name="ITCartQuantityMargin">8dp</dimen>
 
 </resources>
